@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luminatotes | Cute Tote Bags</title>
+    <meta
+      name="description"
+      content="Luminatotes cute printed tote bags at an offer price of Rs.249. Shop Barbie palette tote bags with a simple checkout flow."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&family=Playfair+Display:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Luminatotes home">
+        <span class="brand-mark">L</span>
+        <span>Luminatotes</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#collection">Collection</a>
+        <a href="#offer">Offer</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="cart-pill" type="button" data-open-cart aria-label="Open cart">
+        <i data-lucide="shopping-bag"></i>
+        <span>Cart</span>
+        <strong data-cart-count>0</strong>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">New drop • Limited offer</p>
+          <h1>Luminatotes</h1>
+          <p class="hero-text">
+            Pretty printed tote bags for college, gifting, errands, and everyday
+            Barbie-energy outfits.
+          </p>
+          <div class="price-row" aria-label="Offer price">
+            <span class="old-price">Rs.400</span>
+            <span class="new-price">Rs.249</span>
+            <span class="save-badge">Save Rs.151</span>
+          </div>
+          <div class="hero-actions">
+            <a class="primary-btn" href="#collection">
+              <i data-lucide="sparkles"></i>
+              Shop bags
+            </a>
+            <a
+              class="secondary-btn"
+              href="https://www.instagram.com/lumina_totes?igsh=MXd2a294OXJhb2ZsOQ=="
+              target="_blank"
+              rel="noreferrer"
+            >
+              <i data-lucide="instagram"></i>
+              Instagram
+            </a>
+          </div>
+        </div>
+        <div class="hero-gallery" aria-label="Featured bags">
+          <img class="hero-img hero-img-large" src="assets/bag-1.jpeg" alt="Pink butterfly printed tote bag" />
+          <img class="hero-img" src="assets/bag-5.jpeg" alt="Cherry bow printed tote bag" />
+          <img class="hero-img" src="assets/bag-8.jpeg" alt="Teddy printed tote bag" />
+        </div>
+      </section>
+
+      <section id="offer" class="offer-band">
+        <div>
+          <p class="eyebrow">7 day offer</p>
+          <h2>Offer ends soon</h2>
+        </div>
+        <div class="countdown" aria-label="Offer countdown">
+          <span><strong data-days>07</strong>Days</span>
+          <span><strong data-hours>00</strong>Hours</span>
+          <span><strong data-minutes>00</strong>Minutes</span>
+          <span><strong data-seconds>00</strong>Seconds</span>
+        </div>
+      </section>
+
+      <section id="collection" class="collection">
+        <div class="section-heading">
+          <p class="eyebrow">Choose your favorite</p>
+          <h2>Cute totes at Rs.249</h2>
+        </div>
+        <div class="product-grid" data-products></div>
+      </section>
+
+      <section class="steps" aria-label="Order flow">
+        <div class="step">
+          <i data-lucide="shopping-cart"></i>
+          <h3>Add to cart</h3>
+          <p>Pick one or more totes from the collection.</p>
+        </div>
+        <div class="step">
+          <i data-lucide="clipboard-pen"></i>
+          <h3>Enter details</h3>
+          <p>Share name, phone, and delivery address for your order.</p>
+        </div>
+        <div class="step">
+          <i data-lucide="party-popper"></i>
+          <h3>Order placed</h3>
+          <p>The page shows a confirmation animation without storing data.</p>
+        </div>
+      </section>
+
+      <section id="contact" class="contact-band">
+        <div>
+          <p class="eyebrow">Need help choosing?</p>
+          <h2>Message Luminatotes</h2>
+        </div>
+        <div class="contact-actions">
+          <a class="secondary-btn" href="tel:+919000158541">
+            <i data-lucide="phone"></i>
+            +91 90001 58541
+          </a>
+          <a
+            class="primary-btn"
+            href="https://www.instagram.com/lumina_totes?igsh=MXd2a294OXJhb2ZsOQ=="
+            target="_blank"
+            rel="noreferrer"
+          >
+            <i data-lucide="instagram"></i>
+            Follow @lumina_totes
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <aside class="cart-drawer" data-cart-drawer aria-hidden="true">
+      <div class="drawer-panel">
+        <div class="drawer-header">
+          <div>
+            <p class="eyebrow">Your cart</p>
+            <h2>Almost yours</h2>
+          </div>
+          <button class="icon-btn" type="button" data-close-cart aria-label="Close cart">
+            <i data-lucide="x"></i>
+          </button>
+        </div>
+        <div class="cart-items" data-cart-items></div>
+        <div class="cart-total">
+          <span>Total</span>
+          <strong data-cart-total>Rs.0</strong>
+        </div>
+        <form class="checkout-form" data-checkout-form>
+          <label>
+            Full name
+            <input name="name" type="text" placeholder="Your name" required />
+          </label>
+          <label>
+            Phone number
+            <input name="phone" type="tel" placeholder="+91 90000 00000" required />
+          </label>
+          <label>
+            Delivery address
+            <textarea name="address" rows="3" placeholder="House no, area, city" required></textarea>
+          </label>
+          <label>
+            Notes
+            <input name="notes" type="text" placeholder="Any color/design request" />
+          </label>
+          <fieldset class="payment-options">
+            <legend>Payment method</legend>
+            <label class="payment-option">
+              <input name="payment" type="radio" value="cod" checked />
+              <span>
+                <strong>Cash on Delivery</strong>
+                <small>Pay when your tote arrives</small>
+              </span>
+            </label>
+          </fieldset>
+          <button class="primary-btn place-order-btn" type="submit">
+            <i data-lucide="check-circle-2"></i>
+            Place order
+          </button>
+        </form>
+      </div>
+    </aside>
+
+    <div class="toast" data-toast role="status" aria-live="polite">
+      <i data-lucide="check"></i>
+      <span>Added to cart</span>
+    </div>
+
+    <div class="success-modal" data-success-modal aria-hidden="true">
+      <div class="success-card">
+        <div class="success-burst">
+          <span></span><span></span><span></span><span></span>
+        </div>
+        <div class="success-icon">
+          <i data-lucide="badge-check"></i>
+        </div>
+        <p class="eyebrow">Thank you</p>
+        <h2>Order placed!</h2>
+        <p>
+          Your Luminatotes order has been placed with Cash on Delivery.
+        </p>
+        <button class="primary-btn" type="button" data-close-success>Continue shopping</button>
+      </div>
+    </div>
+  </body>
+</html>
